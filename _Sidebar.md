@@ -1,5 +1,6 @@
  * [Home](https://github.com/laulin/feedoo/wiki/Home)
  * [Quick Start](https://github.com/laulin/feedoo/wiki/Quick-start)
+ * [Pipeline](https://github.com/laulin/feedoo/wiki/Pipeline)
  * [Actions](https://github.com/laulin/feedoo/wiki/Actions)
    * [Input](https://github.com/laulin/feedoo/wiki/Input)
    * [Filters](https://github.com/laulin/feedoo/wiki/Filters)
