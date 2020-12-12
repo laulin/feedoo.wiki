@@ -1,1 +1,7 @@
-Custom sidebar
+ * [Home](https://github.com/laulin/feedoo/wiki/Home)
+ * [Quick Start](https://github.com/laulin/feedoo/wiki/Quick-start)
+ * [Actions](https://github.com/laulin/feedoo/wiki/Actions)
+   * [Input](https://github.com/laulin/feedoo/wiki/Input)
+   * [Filters](https://github.com/laulin/feedoo/wiki/Filters)
+   * [Ouput](https://github.com/laulin/feedoo/wiki/Output)
+   * [Parser](https://github.com/laulin/feedoo/wiki/Parser)
