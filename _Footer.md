@@ -1,0 +1,1 @@
+![](https://github.com/laulin/feedoo/blob/main/images/logo_small.png) Sponsored by [Spartan conseil](https://www.spartan-conseil.fr/)
