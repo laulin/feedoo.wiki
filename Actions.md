@@ -1,0 +1,1 @@
+Page to describe all the possible actions
